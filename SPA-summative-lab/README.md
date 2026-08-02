@@ -27,6 +27,8 @@ This is a dictionary web application that allows users to search for English wor
 
 Open the app here:
 
+https://github.com/bradleychacha-tech/SPA-summative-lab.git
+
 ## Local Setup
 
 ### Requirements
